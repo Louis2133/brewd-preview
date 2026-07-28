@@ -69,7 +69,7 @@ header { background: var(--green); position: sticky; top: 0; z-index: 50; }
 .hero__logo { max-width: min(560px, 100%); margin: 0 auto 20px; }
 .hero p.tag { font-size: clamp(1.2rem, 3vw, 1.6rem); font-family: 'Baloo 2', cursive; font-weight: 700; color: var(--cinnamon); margin: 0 auto 6px; }
 .hero p.sub { color: var(--oat); margin: 0 auto 30px; }
-.hero__stuart { width: 170px; margin: 40px auto -22px; transform: rotate(-6deg); }
+.hero__stuart { width: 170px; margin: 40px auto 16px; transform: rotate(-6deg); }
 
 .btn {
   display: inline-block; background: var(--cinnamon); color: var(--espresso);
@@ -169,6 +169,32 @@ footer { background: var(--green); color: var(--oat); padding: 52px 0 36px; }
   border: 3px solid var(--green); box-shadow: 5px 5px 0 var(--green);
 }
 @media (max-width: 760px) { .photo-strip { grid-template-columns: repeat(2, 1fr); } }
+
+/* photo carousel */
+.photo-carousel { overflow: hidden; padding-bottom: 10px; }
+.photo-carousel__track { display: flex; gap: 18px; width: max-content; animation: carousel-slide 32s linear infinite; }
+.photo-carousel:hover .photo-carousel__track { animation-play-state: paused; }
+.photo-carousel img {
+  width: 240px; height: 240px; object-fit: cover; border-radius: 20px;
+  border: 3px solid var(--green); box-shadow: 5px 5px 0 var(--green);
+}
+@keyframes carousel-slide { from { transform: translateX(0); } to { transform: translateX(-1290px); } }
+@media (prefers-reduced-motion: reduce) { .photo-carousel__track { animation: none; } }
+
+/* staff collage */
+.collage { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin-top: 30px; }
+.collage img {
+  width: 210px; height: 210px; object-fit: cover; border-radius: 18px;
+  border: 3px solid var(--green); box-shadow: 5px 5px 0 var(--green);
+}
+.collage img:first-child { transform: rotate(-3deg); }
+.collage img:last-child { transform: rotate(3deg); }
+
+/* redacted stamp */
+.redacted {
+  display: inline-block; background: var(--espresso); color: var(--cream);
+  padding: 3px 18px; border-radius: 6px; letter-spacing: .1em;
+}
 
 /* helpers */
 .center { text-align: center; }
