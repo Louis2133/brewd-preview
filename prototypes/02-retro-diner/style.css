@@ -69,7 +69,7 @@ header { background: var(--green); position: sticky; top: 0; z-index: 50; }
 .hero__logo { max-width: min(560px, 100%); margin: 0 auto 20px; }
 .hero p.tag { font-size: clamp(1.2rem, 3vw, 1.6rem); font-family: 'Baloo 2', cursive; font-weight: 700; color: var(--cinnamon); margin: 0 auto 6px; }
 .hero p.sub { color: var(--oat); margin: 0 auto 30px; }
-.hero__stuart { width: 170px; margin: 40px auto 16px; transform: rotate(-6deg); }
+.hero__stuart { width: 170px; margin: 40px auto 0; }
 
 .btn {
   display: inline-block; background: var(--cinnamon); color: var(--espresso);
